@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\K22CNT3-NguyễnPhúNam-2210900047-DATN.props" />
+</Project>

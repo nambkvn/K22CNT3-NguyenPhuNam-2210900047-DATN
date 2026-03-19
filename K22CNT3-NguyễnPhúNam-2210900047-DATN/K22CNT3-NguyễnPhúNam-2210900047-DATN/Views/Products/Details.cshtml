@@ -1,0 +1,293 @@
+﻿@model K22CNT3_NguyễnPhúNam_2210900047_DATN.Models.Entities.SanPham
+
+@{
+    ViewData["Title"] = Model.TieuDe;
+}
+
+<!-- Breadcrumb -->
+<nav aria-label="breadcrumb" class="mt-3">
+    <div class="container">
+        <ol class="breadcrumb">
+            <li class="breadcrumb-item">
+                <a asp-controller="Home" asp-action="Index">Trang chủ</a>
+            </li>
+            <li class="breadcrumb-item">
+                <a asp-controller="Products" asp-action="Index">Sản phẩm</a>
+            </li>
+            <li class="breadcrumb-item active">@Model.TieuDe</li>
+        </ol>
+    </div>
+</nav>
+
+<div class="container my-4">
+    <div class="row">
+        <!-- Cột trái: Hình ảnh -->
+        <div class="col-lg-7 mb-4">
+            <div id="productCarousel" class="carousel slide"
+                 data-bs-ride="carousel">
+                <div class="carousel-inner rounded shadow">
+                    @if (Model.HinhAnhSanPhams != null && Model.HinhAnhSanPhams.Any())
+                    {
+                        var isFirst = true;
+                        foreach (var image in Model.HinhAnhSanPhams.OrderBy(i => i.ThuTu))
+                        {
+                            <div class="carousel-item @(isFirst ? "active" : "")">
+                                <img src="@image.UrlAnh"
+                                     class="d-block w-100"
+                                     alt="@Model.TieuDe"
+                                     style="height: 500px; object-fit: contain;
+                                            background: #f8f9fa;" />
+                            </div>
+                            isFirst = false;
+                        }
+                    }
+                    else
+                    {
+                        <div class="carousel-item active">
+                            <div class="d-flex justify-content-center align-items-center"
+                                 style="height: 500px; background: #e9ecef;">
+                                <i class="bi bi-image fs-1 text-muted"></i>
+                            </div>
+                        </div>
+                    }
+                </div>
+
+                @if (Model.HinhAnhSanPhams != null && Model.HinhAnhSanPhams.Count > 1)
+                {
+                    <button class="carousel-control-prev" type="button"
+                            data-bs-target="#productCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button"
+                            data-bs-target="#productCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                }
+            </div>
+
+            <!-- Thumbnails -->
+            @if (Model.HinhAnhSanPhams != null && Model.HinhAnhSanPhams.Count > 1)
+            {
+                <div class="row g-2 mt-2">
+                    @foreach (var image in Model.HinhAnhSanPhams.OrderBy(i => i.ThuTu).Take(5))
+                    {
+                        <div class="col-2">
+                            <img src="@image.UrlAnh"
+                                 class="img-thumbnail"
+                                 style="height: 80px; object-fit: cover; cursor: pointer;"
+                                 onclick="showImage('@image.UrlAnh')" />
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+
+        <!-- Cột phải: Thông tin -->
+        <div class="col-lg-5">
+            <div class="card shadow-sm mb-3">
+                <div class="card-body">
+                    <h2 class="mb-3">@Model.TieuDe</h2>
+
+                    <div class="mb-3">
+                        <span class="badge bg-info me-2">@Model.TinhTrang</span>
+                        <span class="badge bg-secondary">
+                            @Model.IdDanhMucNavigation?.TenDanhMuc
+                        </span>
+                    </div>
+
+                    <h3 class="text-danger mb-4">
+                        @Model.Gia.ToString("N0") ₫
+                    </h3>
+
+                    <ul class="list-group list-group-flush mb-4">
+                        <li class="list-group-item">
+                            <i class="bi bi-geo-alt text-primary me-2"></i>
+                            <strong>Địa điểm:</strong>
+                            @Model.QuanHuyen, @Model.TinhThanh
+                        </li>
+                        <li class="list-group-item">
+                            <i class="bi bi-eye text-primary me-2"></i>
+                            <strong>Lượt xem:</strong>
+                            @(Model.SoLuotXem ?? 0)
+                        </li>
+                        <li class="list-group-item">
+                            <i class="bi bi-calendar text-primary me-2"></i>
+                            <strong>Đăng ngày:</strong>
+                            @Model.NgayTao?.ToString("dd/MM/yyyy HH:mm")
+                        </li>
+                    </ul>
+
+                    <!-- Action buttons -->
+                    <div class="d-grid gap-2">
+                        <a asp-controller="Chat"
+                           asp-action="SendMessage"
+                           asp-route-productId="@Model.Id"
+                           class="btn btn-primary btn-lg">
+                            <i class="bi bi-chat-dots"></i> Nhắn tin cho người bán
+                        </a>
+
+                        <form asp-controller="Favorites"
+                              asp-action="Toggle"
+                              asp-route-productId="@Model.Id"
+                              method="post" class="d-inline">
+                            <button type="submit"
+                                    class="btn btn-outline-danger w-100">
+                                <i class="bi bi-heart"></i> Thêm vào yêu thích
+                            </button>
+                        </form>
+
+                        <button class="btn btn-outline-secondary"
+                                onclick="shareProduct()">
+                            <i class="bi bi-share"></i> Chia sẻ
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Seller Info -->
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h5 class="card-title mb-3">
+                        <i class="bi bi-person"></i> Người bán
+                    </h5>
+                    <div class="d-flex align-items-center mb-3">
+                        @if (!string.IsNullOrEmpty(Model.IdNguoiDungNavigation?.HoSoNguoiDung?.AnhDaiDien))
+                        {
+                            <img src="@Model.IdNguoiDungNavigation.HoSoNguoiDung.AnhDaiDien"
+                                 class="rounded-circle me-3"
+                                 style="width: 60px; height: 60px; object-fit: cover;" />
+                        }
+                        else
+                        {
+                            <i class="bi bi-person-circle fs-1 me-3 text-secondary"></i>
+                        }
+                        <div>
+                            <p class="mb-0 fw-bold">
+                                @Model.IdNguoiDungNavigation?.TenDangNhap
+                            </p>
+                            <small class="text-muted">
+                                Tham gia:
+                                @Model.IdNguoiDungNavigation?.NgayTao?.ToString("MM/yyyy")
+                            </small>
+                            @if (Model.IdNguoiDungNavigation?.HoSoNguoiDung != null)
+                            {
+                                <div>
+                                    <i class="bi bi-star-fill text-warning"></i>
+                                    @Model.IdNguoiDungNavigation.HoSoNguoiDung.DiemUyTin
+                                    <span class="text-muted">
+                                        (@Model.IdNguoiDungNavigation.HoSoNguoiDung.SoSanPhamDaBan đã bán)
+                                    </span>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                    <a asp-controller="User"
+                       asp-action="Profile"
+                       asp-route-id="@Model.IdNguoiDung"
+                       class="btn btn-sm btn-outline-primary w-100">
+                        <i class="bi bi-eye"></i> Xem trang cá nhân
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Description -->
+    <div class="row mt-4">
+        <div class="col-12">
+            <div class="card shadow-sm">
+                <div class="card-body">
+                    <h4 class="mb-3">
+                        <i class="bi bi-file-text"></i> Mô tả chi tiết
+                    </h4>
+                    <p class="text-justify" style="white-space: pre-wrap;">
+                        @(Model.MoTa ?? "Không có mô tả")
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Attributes -->
+    @if (Model.ThuocTinhSanPhams != null && Model.ThuocTinhSanPhams.Any())
+    {
+        <div class="row mt-4">
+            <div class="col-12">
+                <div class="card shadow-sm">
+                    <div class="card-body">
+                        <h4 class="mb-3">
+                            <i class="bi bi-list-check"></i> Thông số kỹ thuật
+                        </h4>
+                        <table class="table table-bordered">
+                            @foreach (var attr in Model.ThuocTinhSanPhams)
+                            {
+                                <tr>
+                                    <td class="fw-bold bg-light" style="width: 30%;">
+                                        @attr.TenThuocTinh
+                                    </td>
+                                    <td>@attr.GiaTri</td>
+                                </tr>
+                            }
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    }
+
+    <!-- Related Products -->
+    @if (ViewBag.RelatedProducts != null && ViewBag.RelatedProducts.Count > 0)
+    {
+        <div class="row mt-5">
+            <div class="col-12">
+                <h4 class="mb-4">
+                    <i class="bi bi-grid"></i> Sản phẩm liên quan
+                </h4>
+                <div class="row g-3">
+                    @foreach (var related in ViewBag.RelatedProducts)
+                    {
+                        <div class="col-lg-3 col-md-4 col-sm-6">
+                            <div class="card product-card h-100">
+                                <a asp-action="Details" asp-route-id="@related.Id">
+                                    @if (related.HinhAnhSanPhams != null && related.HinhAnhSanPhams.Any())
+                                    {
+                                        <img src="@related.HinhAnhSanPhams.First().UrlAnh"
+                                             class="card-img-top"
+                                             style="height: 200px; object-fit: cover;"
+                                             alt="@related.TieuDe" />
+                                    }
+                                    <div class="card-body">
+                                        <h6 class="card-title">
+                                            @related.TieuDe.Substring(0, Math.Min(50, related.TieuDe.Length))...
+                                        </h6>
+                                        <p class="text-danger fw-bold mb-0">
+                                            @related.Gia.ToString("N0") ₫
+                                        </p>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    }
+                </div>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        function shareProduct() {
+            if (navigator.share) {
+                navigator.share({
+                    title: '@Model.TieuDe',
+                    text: 'Xem sản phẩm này trên PhuNam Marketplace',
+                    url: window.location.href
+                });
+            } else {
+                // Fallback: copy link
+                navigator.clipboard.writeText(window.location.href);
+                alert('Đã copy link sản phẩm!');
+            }
+        }
+    </script>
+}

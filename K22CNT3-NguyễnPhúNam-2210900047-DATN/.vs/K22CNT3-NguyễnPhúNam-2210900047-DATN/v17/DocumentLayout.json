@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\services\\cloudinaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|c:\\\u0111\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8F0A1205-D3F4-40E4-842F-0292CB44C9B2}|K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN.csproj|solutionrelative:k22cnt3-nguy\u1EC5nph\u00FAnam-2210900047-datn\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAADwvxUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:48:33.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAADwv5YAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T02:46:58.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CloudinaryService.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Services\\CloudinaryService.cs",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Services\\CloudinaryService.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Services\\CloudinaryService.cs",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Services\\CloudinaryService.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAADwv6kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T02:44:43.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Program.cs",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Program.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Program.cs",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAADwv0kAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T02:08:07.746Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABsBAAAAAAAAAADwvzABAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-25T02:26:09.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:18:58.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:18:57.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-25T02:17:57.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:17:55.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:01:13.702Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

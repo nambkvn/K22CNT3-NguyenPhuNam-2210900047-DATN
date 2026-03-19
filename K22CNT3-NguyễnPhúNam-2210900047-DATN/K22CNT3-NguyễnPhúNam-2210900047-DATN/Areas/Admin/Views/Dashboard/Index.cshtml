@@ -1,0 +1,277 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid py-4">
+    <h2 class="mb-4">
+        <i class="bi bi-speedometer2"></i> Dashboard
+    </h2>
+
+    <!-- Stats Cards Row 1 -->
+    <div class="row g-4 mb-4">
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-primary text-white shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-uppercase mb-1">Người dùng</h6>
+                            <h3 class="mb-0">@ViewBag.TotalUsers</h3>
+                            <small>+@ViewBag.NewUsersThisMonth tháng này</small>
+                        </div>
+                        <i class="bi bi-people fs-1 opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-success text-white shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-uppercase mb-1">Sản phẩm</h6>
+                            <h3 class="mb-0">@ViewBag.TotalProducts</h3>
+                            <small>@ViewBag.PendingProducts chờ duyệt</small>
+                        </div>
+                        <i class="bi bi-box-seam fs-1 opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-info text-white shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-uppercase mb-1">Giao dịch</h6>
+                            <h3 class="mb-0">@ViewBag.CompletedTransactions</h3>
+                            <small>Hoàn thành</small>
+                        </div>
+                        <i class="bi bi-receipt fs-1 opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-xl-3 col-md-6">
+            <div class="card bg-warning text-white shadow">
+                <div class="card-body">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <div>
+                            <h6 class="text-uppercase mb-1">Doanh thu</h6>
+                            <h3 class="mb-0">
+                                @ViewBag.TotalRevenue.ToString("N0") ₫
+                            </h3>
+                            <small>Phí dịch vụ</small>
+                        </div>
+                        <i class="bi bi-cash-stack fs-1 opacity-50"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Charts Row -->
+    <div class="row g-4 mb-4">
+        <!-- Revenue Chart -->
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-graph-up"></i> Doanh thu 6 tháng
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="revenueChart" height="80"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product Stats -->
+        <div class="col-lg-4">
+            <div class="card shadow">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-pie-chart"></i> Trạng thái sản phẩm
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <canvas id="productChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Tables Row -->
+    <div class="row g-4">
+        <!-- Latest Products -->
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-header bg-white d-flex justify-content-between">
+                    <h5 class="mb-0">
+                        <i class="bi bi-clock-history"></i> Sản phẩm mới nhất
+                    </h5>
+                    <a asp-controller="Products" asp-action="Index"
+                       class="btn btn-sm btn-primary">
+                        Xem tất cả
+                    </a>
+                </div>
+                <div class="card-body p-0">
+                    <div class="table-responsive">
+                        <table class="table table-hover mb-0">
+                            <thead class="table-light">
+                                <tr>
+                                    <th>Hình</th>
+                                    <th>Tiêu đề</th>
+                                    <th>Người đăng</th>
+                                    <th>Giá</th>
+                                    <th>Trạng thái</th>
+                                    <th>Thao tác</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var p in ViewBag.LatestProducts)
+                                {
+                                    <tr>
+                                        <td>
+                                            @if (p.HinhAnhSanPhams.Any())
+                                            {
+                                                <img src="@p.HinhAnhSanPhams.First().UrlAnh"
+                                                     style="width: 50px; height: 50px;
+                                                            object-fit: cover;" />
+                                            }
+                                        </td>
+                                        <td>@p.TieuDe.Substring(0, Math.Min(40, p.TieuDe.Length))...</td>
+                                        <td>@p.IdNguoiDungNavigation?.TenDangNhap</td>
+                                        <td class="fw-bold">@p.Gia.ToString("N0") ₫</td>
+                                        <td>
+                                            @if (p.TrangThai == "Pending")
+                                            {
+                                                <span class="badge bg-warning">Chờ duyệt</span>
+                                            }
+                                            else if (p.TrangThai == "Approved")
+                                            {
+                                                <span class="badge bg-success">Đã duyệt</span>
+                                            }
+                                        </td>
+                                        <td>
+                                            <a asp-controller="Products"
+                                               asp-action="Details"
+                                               asp-route-id="@p.Id"
+                                               class="btn btn-sm btn-info">
+                                                <i class="bi bi-eye"></i>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Top Sellers -->
+        <div class="col-lg-4">
+            <div class="card shadow">
+                <div class="card-header bg-white">
+                    <h5 class="mb-0">
+                        <i class="bi bi-trophy"></i> Top người bán
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="list-group list-group-flush">
+                        @foreach (var seller in ViewBag.TopSellers)
+                        {
+                            <div class="list-group-item d-flex justify-content-between align-items-center">
+                                <div>
+                                    <h6 class="mb-0">@seller.TenDangNhap</h6>
+                                    <small class="text-muted">
+                                        <i class="bi bi-star-fill text-warning"></i>
+                                        @seller.HoSoNguoiDung?.DiemUyTin
+                                    </small>
+                                </div>
+                                <span class="badge bg-primary rounded-pill">
+                                    @seller.HoSoNguoiDung?.SoSanPhamDaBan đã bán
+                                </span>
+                            </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script>
+        // Revenue Chart
+        fetch('@Url.Action("GetRevenueChartData", "Dashboard")')
+            .then(res => res.json())
+            .then(data => {
+                const ctx = document.getElementById('revenueChart');
+                new Chart(ctx, {
+                    type: 'line',
+                    data: {
+                        labels: data.map(d => d.label),
+                        datasets: [{
+                            label: 'Doanh thu (VNĐ)',
+                            data: data.map(d => d.revenue),
+                            borderColor: 'rgb(75, 192, 192)',
+                            backgroundColor: 'rgba(75, 192, 192, 0.1)',
+                            tension: 0.4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: { display: true }
+                        },
+                        scales: {
+                            y: {
+                                beginAtZero: true,
+                                ticks: {
+                                    callback: function(value) {
+                                        return value.toLocaleString('vi-VN') + ' ₫';
+                                    }
+                                }
+                            }
+                        }
+                    }
+                });
+            });
+
+        // Product Stats Chart
+        fetch('@Url.Action("GetProductStatsData", "Dashboard")')
+            .then(res => res.json())
+            .then(data => {
+                const ctx = document.getElementById('productChart');
+                new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Chờ duyệt', 'Đã duyệt', 'Từ chối', 'Đã bán'],
+                        datasets: [{
+                            data: [data.pending, data.approved,
+                                   data.rejected, data.sold],
+                            backgroundColor: [
+                                'rgba(255, 206, 86, 0.8)',
+                                'rgba(75, 192, 192, 0.8)',
+                                'rgba(255, 99, 132, 0.8)',
+                                'rgba(153, 102, 255, 0.8)'
+                            ]
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: { position: 'bottom' }
+                        }
+                    }
+                });
+            });
+    </script>
+}

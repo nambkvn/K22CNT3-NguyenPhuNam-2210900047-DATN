@@ -1,0 +1,189 @@
+﻿@model K22CNT3_NguyễnPhúNam_2210900047_DATN.Models.ViewModels.SanPhamViewModel
+
+@{
+    ViewData["Title"] = "Đăng tin bán";
+}
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow">
+                <div class="card-body p-4">
+                    <h2 class="mb-4">
+                        <i class="bi bi-plus-circle"></i> Đăng tin bán sản phẩm
+                    </h2>
+
+                    @if (TempData["ErrorMessage"] != null)
+                    {
+                        <div class="alert alert-danger">
+                            @TempData["ErrorMessage"]
+                        </div>
+                    }
+
+                    <form asp-action="Create" method="post"
+                          enctype="multipart/form-data">
+
+                        <div asp-validation-summary="ModelOnly"
+                             class="text-danger mb-3"></div>
+
+                        <!-- Tiêu đề -->
+                        <div class="mb-3">
+                            <label asp-for="TieuDe" class="form-label">
+                                Tiêu đề <span class="text-danger">*</span>
+                            </label>
+                            <input asp-for="TieuDe" class="form-control"
+                                   placeholder="VD: iPhone 13 Pro Max 256GB" />
+                            <span asp-validation-for="TieuDe"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <!-- Danh mục -->
+                        <div class="mb-3">
+                            <label asp-for="IdDanhMuc" class="form-label">
+                                Danh mục <span class="text-danger">*</span>
+                            </label>
+                            <select asp-for="IdDanhMuc" class="form-select">
+                                <option value="">-- Chọn danh mục --</option>
+                                @foreach (var cat in ViewBag.Categories)
+                                {
+                                    <option value="@cat.Id">@cat.TenDanhMuc</option>
+                                }
+                            </select>
+                            <span asp-validation-for="IdDanhMuc"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <!-- Giá -->
+                        <div class="mb-3">
+                            <label asp-for="Gia" class="form-label">
+                                Giá <span class="text-danger">*</span>
+                            </label>
+                            <div class="input-group">
+                                <input asp-for="Gia" type="number"
+                                       class="form-control"
+                                       placeholder="0" />
+                                <span class="input-group-text">₫</span>
+                            </div>
+                            <span asp-validation-for="Gia"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <!-- Tình trạng -->
+                        <div class="mb-3">
+                            <label asp-for="TinhTrang" class="form-label">
+                                Tình trạng <span class="text-danger">*</span>
+                            </label>
+                            <select asp-for="TinhTrang" class="form-select">
+                                <option value="">-- Chọn tình trạng --</option>
+                                <option value="Mới 100%">Mới 100%</option>
+                                <option value="Như mới">Như mới (99%)</option>
+                                <option value="Đã sử dụng">Đã sử dụng</option>
+                            </select>
+                            <span asp-validation-for="TinhTrang"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <!-- Mô tả -->
+                        <div class="mb-3">
+                            <label asp-for="MoTa" class="form-label">
+                                Mô tả chi tiết
+                            </label>
+                            <textarea asp-for="MoTa" class="form-control"
+                                      rows="6"
+                                      placeholder="Mô tả chi tiết về sản phẩm...">
+                            </textarea>
+                            <span asp-validation-for="MoTa"
+                                  class="text-danger"></span>
+                        </div>
+
+                        <!-- Địa điểm -->
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="TinhThanh" class="form-label">
+                                    Tỉnh/Thành phố <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="TinhThanh" class="form-control"
+                                       placeholder="Hà Nội" />
+                                <span asp-validation-for="TinhThanh"
+                                      class="text-danger"></span>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label asp-for="QuanHuyen" class="form-label">
+                                    Quận/Huyện <span class="text-danger">*</span>
+                                </label>
+                                <input asp-for="QuanHuyen" class="form-control"
+                                       placeholder="Ba Đình" />
+                                <span asp-validation-for="QuanHuyen"
+                                      class="text-danger"></span>
+                            </div>
+                        </div>
+
+                        <!-- Hình ảnh -->
+                        <div class="mb-3">
+                            <label asp-for="HinhAnh" class="form-label">
+                                Hình ảnh <span class="text-danger">*</span>
+                            </label>
+                            <input asp-for="HinhAnh" type="file"
+                                   class="form-control"
+                                   multiple accept="image/*"
+                                   onchange="previewImages(event)" />
+                            <span asp-validation-for="HinhAnh"
+                                  class="text-danger"></span>
+                            <small class="text-muted">
+                                Tối đa 10 ảnh, mỗi ảnh < 5MB
+                            </small>
+
+                            <!-- Preview ảnh -->
+                            <div id="imagePreview" class="mt-3 row g-2">
+                            </div>
+                        </div>
+
+                        <!-- Nút submit -->
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-primary btn-lg">
+                                <i class="bi bi-check-circle"></i> Đăng tin
+                            </button>
+                            <a asp-action="Index" class="btn btn-outline-secondary">
+                                <i class="bi bi-x-circle"></i> Hủy
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        function previewImages(event) {
+            const preview = document.getElementById('imagePreview');
+            preview.innerHTML = '';
+
+            const files = event.target.files;
+
+            for (let i = 0; i < files.length && i < 10; i++) {
+                const file = files[i];
+                const reader = new FileReader();
+
+                reader.onload = function(e) {
+                    const col = document.createElement('div');
+                    col.className = 'col-md-3 col-sm-4 col-6';
+
+                    const img = document.createElement('img');
+                    img.src = e.target.result;
+                    img.className = 'img-thumbnail';
+                    img.style.height = '150px';
+                    img.style.objectFit = 'cover';
+
+                    col.appendChild(img);
+                    preview.appendChild(col);
+                };
+
+                reader.readAsDataURL(file);
+            }
+        }
+    </script>
+}

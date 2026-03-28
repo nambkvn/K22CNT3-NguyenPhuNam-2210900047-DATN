@@ -50,21 +50,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
-              "ViewState": "AgIAAAABAAAAAAAAAADwvxUBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T02:48:33.998Z",
-              "EditorCaption": ""
-            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
@@ -75,8 +62,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Controllers\\DashboardController.cs",
               "ViewState": "AgIAAIQAAAAAAAAAAADwv5YAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T02:46:58.37Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:46:58.37Z"
             },
             {
               "$type": "Document",
@@ -88,8 +74,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Services\\CloudinaryService.cs",
               "ViewState": "AgIAAIoAAAAAAAAAAADwv6kAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T02:44:43.417Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:44:43.417Z"
             },
             {
               "$type": "Document",
@@ -106,6 +91,18 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAABAAAAAAAAAADwvxUBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-25T02:48:33.998Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 3,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n t\u1ED1t nghi\u1EC7p\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
@@ -114,8 +111,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Controllers\\ProductController.cs",
               "ViewState": "AgIAABsBAAAAAAAAAADwvzABAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-25T02:26:09.735Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:26:09.735Z"
             },
             {
               "$type": "Document",
@@ -127,8 +123,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewImports.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T02:18:58.614Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:18:58.614Z"
             },
             {
               "$type": "Document",
@@ -140,8 +135,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T02:18:57.143Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:18:57.143Z"
             },
             {
               "$type": "Document",
@@ -153,8 +147,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml.css",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-25T02:17:57.908Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:17:57.908Z"
             },
             {
               "$type": "Document",
@@ -166,8 +159,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T02:17:55.329Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:17:55.329Z"
             },
             {
               "$type": "Document",
@@ -179,8 +171,7 @@
               "RelativeToolTip": "K22CNT3-Nguy\u1EC5nPh\u00FANam-2210900047-DATN\\Areas\\Admin\\Views\\_ViewStart.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-25T02:01:13.702Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-25T02:01:13.702Z"
             }
           ]
         }
